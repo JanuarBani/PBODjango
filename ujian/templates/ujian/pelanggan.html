@@ -1,0 +1,21 @@
+{% extends 'ujian/base.html' %}
+{% block content %}
+    <h1>Halaman pelanggan</h1>
+    <table class="table  table-hover">
+        <tr>
+            <th class="bg-info">No</th>
+            <th class="bg-info">Nama</th>
+            <th class="bg-info">Alamat</th>
+        </tr>
+        {% for p in pelanggan %}
+            <tr>
+                <tbody>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ p.nama }}</td>
+                    <td>{{ p.alamat }}</td>
+                </tbody>
+            </tr>
+        {% endfor %}
+    </table>
+{% endblock content %}
+    
